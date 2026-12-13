@@ -4102,9 +4102,9 @@
     "item": "garam masala"
    },
    {
-    "qty": 3,
+    "qty": 2.25,
     "unit": "lb",
-    "item": "chicken thighs, on the bone"
+    "item": "boneless, skinless chicken thighs, left whole or cut into 2-inch pieces"
    },
    {
     "qty": 0.25,
@@ -4181,21 +4181,23 @@
    "Whisk together the yogurt, lemon juice, turmeric, cumin and garam masala in a large bowl. Put the chicken in, and coat with the marinade. Cover, and refrigerate (for up to a day).",
    "In a large pan over medium heat, melt the butter in the oil until it starts to foam. Add the onions, and cook, stirring frequently, until translucent. Add the garlic, ginger and cumin seeds, and cook until the onions start to brown.",
    "Add the cinnamon stick, tomatoes, chiles and salt, and cook until the chiles are soft, about 10 minutes.",
-   "Add the chicken and marinade to the pan, and cook for 5 minutes, then add the chicken stock. Bring the mixture to a boil, then lower the heat and simmer, uncovered, for approximately 30 minutes.",
-   "Stir in the cream and tomato paste, and simmer until the chicken is cooked through, approximately 10 to 15 minutes.",
+   "Add the chicken and marinade to the pan, and cook for 5 minutes, then add the chicken stock. Bring the mixture to a boil, then lower the heat and simmer, uncovered, for 15 to 20 minutes.",
+   "Stir in the cream and tomato paste, and simmer until the chicken is cooked through, 5 to 10 minutes (165 degrees); don’t overcook, or the pieces turn stringy.",
    "Add the almonds, if using, cook for an additional 5 minutes and remove from the heat. Garnish with the cilantro leaves."
   ],
   "tips": [
-   "Boneless thighs: use about 2¼ pounds boneless, skinless chicken thighs in place of the 3 pounds bone-in, left whole or cut into 2-inch pieces. Marinate the same way. Boneless cooks faster, so in step 4 simmer only about 15 to 20 minutes after adding the stock, then in step 5 simmer with the cream just until the chicken is cooked through (165 degrees), 5 to 10 minutes. Overcooking will make the pieces stringy.",
+   "Bone-in thighs (the original NYT version): use 3 pounds bone-in chicken thighs. In step 4, simmer about 30 minutes after adding the stock, then in step 5 simmer with the cream until cooked through, 10 to 15 minutes.",
    "Canned tomatoes: use one (14.5-ounce) can diced or crushed tomatoes, with their juice, in place of the 2 fresh tomatoes. Canned tomatoes add more liquid, so in step 3 cook with the chiles until the mixture thickens and the oil starts to separate at the edges, about 15 minutes instead of 10. If the sauce still seems thin at the end, simmer uncovered a few minutes longer after adding the cream."
   ],
-  "notes": [],
+  "notes": [
+   "Adapted to use boneless thighs by default; the original calls for bone-in."
+  ],
   "source": {
    "label": "NYT Cooking, recipe from Amandeep Sharma, adapted by Sam Sifton",
    "url": ""
   },
   "createdAt": "2026-11-08T20:50:00Z",
-  "updatedAt": "2026-12-12T20:00:00Z"
+  "updatedAt": "2026-12-13T02:00:00Z"
  },
  "pasta-alla-genovese": {
   "title": "Pasta Alla Genovese",
