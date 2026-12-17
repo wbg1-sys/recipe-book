@@ -2176,7 +2176,7 @@
     "qtyMax": 8
    },
    {
-    "qty": 1.25,
+    "qty": 0.625,
     "item": "chicken stock",
     "unit": "cup"
    },
@@ -2212,13 +2212,15 @@
   "tips": [
    "Gluten-free: the dish is gluten-free as written; serve it with gluten-free bread instead of crusty bread."
   ],
-  "notes": [],
+  "notes": [
+   "Stock halved from the original 1¼ cups for a less soupy pan."
+  ],
   "source": {
    "label": "NYT Cooking",
    "url": ""
   },
   "createdAt": "2026-10-23T20:25:00Z",
-  "updatedAt": "2026-11-23T18:00:00Z"
+  "updatedAt": "2026-12-17T20:00:00Z"
  },
  "craig-claibornes-beef-stroganoff": {
   "title": "Craig Claiborne’s Beef Stroganoff",

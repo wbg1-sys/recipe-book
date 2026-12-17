@@ -325,10 +325,25 @@ function fmtNum(q, unit) {
   if (frac > 0.94) return String(whole + 1);
   let best = FRACS[0], err = 9;
   for (const f of FRACS) { const e = Math.abs(frac - f[0]); if (e < err) { err = e; best = f; } }
-  if (err > 0.05) return String(Math.round(q * 100) / 100);
+  if (err > 0.07) return String(Math.round(q * 100) / 100);
   return (whole ? whole : "") + best[1];
 }
 function unitLabel(unit, q) { if (!unit) return ""; return q > 1 && PLURAL[unit] ? PLURAL[unit] : unit; }
+/* Scale amounts written in parentheses, e.g. "(about 8 thighs)" or "(1½ cups)",
+   but not sizes like "(28-ounce)", "(8-inch)" or per-piece weights "(6 ounces each)". */
+const PAREN_NUM = /(\d+(?:\.\d+)?)?([½¼¾⅓⅔⅛⅜⅝⅞])?/g;
+const UFRAC = { "½": .5, "¼": .25, "¾": .75, "⅓": 1 / 3, "⅔": 2 / 3, "⅛": .125, "⅜": .375, "⅝": .625, "⅞": .875 };
+function scaleItem(text, f) {
+  if (!f || Math.abs(f - 1) < 1e-9) return text;
+  return text.replace(/\(([^()]*\d[^()]*|[^()]*[½¼¾⅓⅔][^()]*)\)/g, (all, inner) => {
+    if (/\beach\b|inch|[\d½¼¾⅓⅔⅛⅜⅝⅞]-/i.test(inner)) return all;
+    return "(" + inner.replace(PAREN_NUM, (m, w, fr) => {
+      if (!m) return m;
+      const v = (w ? parseFloat(w) : 0) + (fr ? UFRAC[fr] : 0);
+      return fmtNum(v * f);
+    }) + ")";
+  });
+}
 function amountText(i, factor) {
   if (i.qty == null) return "";
   const a = convert(i.qty * factor, i.unit, S.system);
@@ -487,7 +502,7 @@ function ingredientList(r, f, id, interactive, pfx = "ing") {
   r.ingredients.forEach((i, ix) => {
     if (i.group && i.group !== grp) { grp = i.group; ul.append(h("li", { class: "grp", text: i.group })); }
     const amt = amountText(i, f);
-    const txt = h("span", { class: "txt" }, amt ? h("span", { class: "amt", text: amt + " " }) : null, i.item);
+    const txt = h("span", { class: "txt" }, amt ? h("span", { class: "amt", text: amt + " " }) : null, scaleItem(i.item, f));
     if (!interactive) { ul.append(h("li", null, h("label", { style: "cursor:default" }, h("span"), txt))); return; }
     const li = h("li", { class: done.has(ix) ? "done" : "" });
     const cb = h("input", { type: "checkbox", id: pfx + "-" + ix, checked: done.has(ix) });
@@ -560,7 +575,7 @@ function recipeText(r, f) {
   L.push("", "INGREDIENTS"); let grp = null;
   r.ingredients.forEach((i) => {
     if (i.group && i.group !== grp) { grp = i.group; L.push("", i.group + ":"); }
-    const amt = amountText(i, f); L.push("• " + (amt ? amt + " " : "") + i.item);
+    const amt = amountText(i, f); L.push("• " + (amt ? amt + " " : "") + scaleItem(i.item, f));
   });
   L.push("", "INSTRUCTIONS");
   r.steps.forEach((s, ix) => L.push((ix + 1) + ". " + s));
