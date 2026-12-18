@@ -4735,5 +4735,50 @@
   },
   "createdAt": "2026-12-18T20:00:00Z",
   "updatedAt": "2026-12-18T20:00:00Z"
+ },
+ "steamed-broccoli-for-baby": {
+  "title": "Steamed Broccoli for Baby",
+  "category": "Baby",
+  "description": "Broccoli steamed until very soft, served as easy-to-hold florets or chopped small. No added salt.",
+  "servings": null,
+  "servingsText": "",
+  "prep": "5 minutes",
+  "cook": "8 to 10 minutes",
+  "total": "About 15 minutes",
+  "ingredients": [
+   {
+    "qty": 1,
+    "unit": "head",
+    "item": "broccoli (or about 2 cups florets)"
+   },
+   {
+    "qty": null,
+    "item": "Butter or olive oil, a little (optional)"
+   },
+   {
+    "qty": null,
+    "item": "Grated Parmesan, a light sprinkle (optional)"
+   }
+  ],
+  "steps": [
+   "Put about an inch of water in a pot with a steamer basket; the water should sit just below the basket. Bring to a boil over high heat.",
+   "Cut the broccoli into florets. For finger food, leave about an inch of stem on each floret as a handle; peel and slice the stems if you want to use them too.",
+   "Set the florets in the basket over the boiling water, cover, and steam until very soft, 8 to 10 minutes, a few minutes longer than for adults.",
+   "Check doneness: a floret should squish easily between your thumb and finger, and the stem should give with no crunch. Steam a few minutes more if needed.",
+   "Lift out the basket, let cool, and serve plain or with a little butter or olive oil."
+  ],
+  "tips": [
+   "Serving at 10 to 12 months: whole soft florets with a stem handle are easy to hold and gnaw. If your baby bites off big pieces, chop into small, pea-sized bits instead.",
+   "Mix-ins: chop finely and stir into pasta, rice, eggs or mashed potatoes, or mash with ricotta.",
+   "Without a basket: put ½ inch of water in a lidded skillet, bring to a boil, add the florets, cover, and cook 6 to 8 minutes until very soft; drain.",
+   "Storage: keeps 3 to 4 days in the fridge."
+  ],
+  "notes": [],
+  "source": {
+   "label": "",
+   "url": ""
+  },
+  "createdAt": "2026-12-18T20:20:00Z",
+  "updatedAt": "2026-12-18T20:20:00Z"
  }
 }
