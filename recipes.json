@@ -4684,5 +4684,56 @@
   },
   "createdAt": "2026-11-26T20:00:00Z",
   "updatedAt": "2026-11-26T20:00:00Z"
+ },
+ "roasted-acorn-squash-for-baby": {
+  "title": "Roasted Acorn Squash for Baby",
+  "category": "Baby",
+  "description": "Sweet, soft roasted acorn squash, scooped and mashed or served as soft pieces. Good from about 6 months; no added salt.",
+  "servings": null,
+  "servingsText": "",
+  "prep": "5 minutes",
+  "cook": "35 to 45 minutes",
+  "total": "About 50 minutes",
+  "ingredients": [
+   {
+    "qty": 1,
+    "item": "acorn squash"
+   },
+   {
+    "qty": 1,
+    "unit": "tsp",
+    "item": "olive oil or melted butter"
+   },
+   {
+    "qty": null,
+    "item": "Cinnamon, a pinch (optional)"
+   },
+   {
+    "qty": null,
+    "item": "Butter, whole-milk yogurt, ricotta, or breast milk or formula, for mashing (optional)"
+   }
+  ],
+  "steps": [
+   "Heat oven to 400 degrees and line a sheet pan with parchment or foil.",
+   "Halve the squash through the stem (a damp towel under the cutting board keeps it from sliding) and scoop out the seeds.",
+   "Brush the cut sides lightly with olive oil or melted butter. Skip the salt; add a pinch of cinnamon if you like.",
+   "Roast cut side down until the flesh is very soft and a fork slides in with no resistance, 35 to 45 minutes (closer to 30 minutes for a small squash).",
+   "Let cool about 10 minutes, then scoop the flesh away from the skin and discard the skin.",
+   "Serve mashed with a fork (plain, or with a little butter, yogurt, ricotta, or breast milk or formula to thin it), as soft pea-sized pieces that squish easily between your fingers, or stirred into pasta, rice, oatmeal or eggs."
+  ],
+  "tips": [
+   "Wedges: cut the squash into 1-inch wedges along the ridges and roast at 400 degrees for 25 to 30 minutes, flipping once. Peel off the skin before serving.",
+   "Cook alongside dinner: roast an extra unseasoned half next to [[sausage-stuffed-acorn-squash]] and scoop it out for the baby.",
+   "Storage: keeps 3 to 4 days in the fridge; the mash freezes well in ice cube trays."
+  ],
+  "notes": [
+   "Always remove the skin; it stays tough even after roasting."
+  ],
+  "source": {
+   "label": "",
+   "url": ""
+  },
+  "createdAt": "2026-12-18T20:00:00Z",
+  "updatedAt": "2026-12-18T20:00:00Z"
  }
 }
