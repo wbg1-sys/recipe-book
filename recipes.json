@@ -3549,6 +3549,11 @@
     "item": "pitted green olives, such as Manzanilla (optional)"
    },
    {
+    "qty": 1,
+    "unit": "cup",
+    "item": "frozen peas (optional)"
+   },
+   {
     "qty": 0.25,
     "unit": "cup",
     "item": "chopped fresh parsley"
@@ -3565,7 +3570,7 @@
    "Reduce the heat to medium. Add the onion and bell peppers with the remaining ½ teaspoon salt and cook, stirring and scraping up the browned bits, until softened, about 7 minutes. Add the garlic, smoked paprika and tomato paste and cook, stirring, until fragrant, about 1 minute.",
    "Pour in the wine and scrape the bottom of the pot; simmer 2 minutes. Add the broth, potatoes, bay leaves and saffron if using (crumble it in). Bring to a boil, then cover, reduce heat to medium-low, and simmer 10 minutes to give the potatoes a head start (tomatoes slow their softening). Stir in the tomatoes, then return the chicken, chorizo and any juices from the plate and stir to submerge.",
    "Bring to a simmer, cover, reduce heat to low, and cook until the potatoes are tender and the chicken is very tender, about 25 minutes.",
-   "Uncover, stir in the olives if using, and simmer 5 minutes to thicken slightly. Discard the bay leaves and taste for salt. Scatter with the parsley and serve in shallow bowls with lemon wedges and crusty bread."
+   "Uncover, stir in the olives and peas, if using,, and simmer 5 minutes to thicken slightly. Discard the bay leaves and taste for salt. Scatter with the parsley and serve in shallow bowls with lemon wedges and crusty bread."
   ],
   "tips": [
    "Chorizo: use cured Spanish chorizo (the firm, salami-like kind), not fresh Mexican chorizo, which crumbles and cooks differently.",
@@ -3582,7 +3587,7 @@
    "url": ""
   },
   "createdAt": "2026-10-29T23:54:00Z",
-  "updatedAt": "2026-12-22T03:00:00Z"
+  "updatedAt": "2026-12-22T03:10:00Z"
  },
  "sausage-stuffed-acorn-squash": {
   "title": "Sausage-Stuffed Acorn Squash",
