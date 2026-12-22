@@ -3532,7 +3532,7 @@
    {
     "qty": 1.5,
     "unit": "lb",
-    "item": "Yukon Gold potatoes, cut into 1-inch chunks"
+    "item": "Yukon Gold potatoes, cut into ¾-inch chunks"
    },
    {
     "qty": 2,
@@ -3563,7 +3563,7 @@
    "Heat 1 tablespoon olive oil in a large Dutch oven over medium. Add the chorizo and cook, stirring, until it releases its red oil and starts to crisp, about 4 minutes. Move to a plate with a slotted spoon, leaving the oil in the pot.",
    "Add the remaining 1 tablespoon olive oil and raise the heat to medium-high. Working in 2 batches so the pot isn’t crowded, brown the chicken without moving it until deep golden on the first side, about 4 minutes, then flip and cook 2 minutes more. It doesn’t need to cook through. Move to the plate with the chorizo.",
    "Reduce the heat to medium. Add the onion and bell peppers with the remaining ½ teaspoon salt and cook, stirring and scraping up the browned bits, until softened, about 7 minutes. Add the garlic, smoked paprika and tomato paste and cook, stirring, until fragrant, about 1 minute.",
-   "Pour in the wine and scrape the bottom of the pot; simmer 2 minutes. Add the tomatoes, broth, potatoes, bay leaves and saffron if using (crumble it in). Return the chicken, chorizo and any juices from the plate and stir to submerge.",
+   "Pour in the wine and scrape the bottom of the pot; simmer 2 minutes. Add the broth, potatoes, bay leaves and saffron if using (crumble it in). Bring to a boil, then cover, reduce heat to medium-low, and simmer 10 minutes to give the potatoes a head start (tomatoes slow their softening). Stir in the tomatoes, then return the chicken, chorizo and any juices from the plate and stir to submerge.",
    "Bring to a simmer, cover, reduce heat to low, and cook until the potatoes are tender and the chicken is very tender, about 25 minutes.",
    "Uncover, stir in the olives if using, and simmer 5 minutes to thicken slightly. Discard the bay leaves and taste for salt. Scatter with the parsley and serve in shallow bowls with lemon wedges and crusty bread."
   ],
@@ -3571,7 +3571,8 @@
    "Chorizo: use cured Spanish chorizo (the firm, salami-like kind), not fresh Mexican chorizo, which crumbles and cooks differently.",
    "Bone-in thighs: use 2½ pounds bone-in, skin-on thighs. Brown skin side down about 8 minutes, nestle them in skin side up above the liquid, and braise about 35 minutes.",
    "Make ahead: it’s even better the next day.",
-   "Gluten-free: serve with rice or gluten-free bread instead of crusty bread, and check the chorizo label."
+   "Gluten-free: serve with rice or gluten-free bread instead of crusty bread, and check the chorizo label.",
+   "Firm potatoes: the tomatoes and wine slow their softening. If they're still firm at the end, simmer covered 10 minutes more; boneless thighs won't dry out. Russets soften faster than Yukon Golds."
   ],
   "notes": [
    "Thighs stay juicy through the braise, so don’t swap in breasts, which dry out."
@@ -3581,7 +3582,7 @@
    "url": ""
   },
   "createdAt": "2026-10-29T23:54:00Z",
-  "updatedAt": "2026-11-23T18:00:00Z"
+  "updatedAt": "2026-12-22T03:00:00Z"
  },
  "sausage-stuffed-acorn-squash": {
   "title": "Sausage-Stuffed Acorn Squash",
