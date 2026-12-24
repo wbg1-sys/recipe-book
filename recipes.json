@@ -3877,7 +3877,7 @@
   "total": "2 hours 45 minutes",
   "ingredients": [
    {
-    "qty": 0.25,
+    "qty": 0.5,
     "unit": "cup",
     "item": "all-purpose flour"
    },
@@ -3886,13 +3886,13 @@
     "item": "Salt and freshly ground black pepper"
    },
    {
-    "qty": 1,
+    "qty": 2,
     "unit": "lb",
     "item": "beef stewing meat, trimmed and cut into inch cubes"
    },
    {
-    "qty": 5,
-    "unit": "tsp",
+    "qty": 2,
+    "unit": "tbsp",
     "item": "vegetable oil"
    },
    {
@@ -3937,14 +3937,14 @@
    "Firm potatoes: the tomatoes' acidity slows potatoes from softening. If they're still firm, keep simmering, covered, 10 to 15 minutes more; check that they're submerged and the pot is at a steady simmer."
   ],
   "notes": [
-   "Adapted: a can of hand-crushed whole tomatoes replaces the beef broth, and the potatoes go in with the onions and carrots for a longer simmer."
+   "Adapted: the beef is doubled to 2 pounds (with more flour and oil to brown it), a can of hand-crushed whole tomatoes replaces the beef broth, and the potatoes go in with the onions and carrots for a longer simmer."
   ],
   "source": {
    "label": "NYT Cooking, Molly O’Neill",
    "url": ""
   },
   "createdAt": "2026-11-05T18:24:00Z",
-  "updatedAt": "2026-12-24T15:30:00Z"
+  "updatedAt": "2026-12-24T15:40:00Z"
  },
  "middle-school-tacos": {
   "title": "Middle-School Tacos",
