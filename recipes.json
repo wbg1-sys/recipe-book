@@ -3873,8 +3873,8 @@
   "servings": 4,
   "servingsText": "4",
   "prep": "15 minutes",
-  "cook": "About 2 hours 45 minutes",
-  "total": "About 3 hours",
+  "cook": "About 3 hours",
+  "total": "About 3¼ hours",
   "ingredients": [
    {
     "qty": 0.5,
@@ -3943,23 +3943,24 @@
    }
   ],
   "steps": [
-   "Season the beef with 1½ teaspoons salt. Combine the flour and ¼ teaspoon pepper in a bowl, add the beef and toss to coat well. Heat 3 teaspoons of the oil in a large pot. Add the beef a few pieces at a time; do not overcrowd. Cook, turning the pieces until beef is browned on all sides, about 5 minutes per batch; add more oil as needed between batches.",
-   "Remove the beef from the pot and add the vinegar, wine, garlic and thyme. Cook over medium-high heat, scraping the pan with a wooden spoon to loosen any browned bits, until the wine is reduced by about half, about 4 minutes. Add the beef, hand-crushed tomatoes with their juices, beef broth and bay leaves. Bring to a boil, then reduce to a slow simmer.",
-   "Cover and cook, stirring and scraping the bottom now and then so nothing sticks, until the beef is tender, about 1½ hours. Add the onions, carrots and potatoes and simmer, covered, stirring occasionally, until the vegetables are tender, 45 to 50 minutes. Add a splash more broth or water if the stew gets thick or the vegetables aren't covered. Discard the bay leaves and thyme stems, season with salt and pepper to taste, and serve."
+   "Heat oven to 325 degrees. Season the beef with 1½ teaspoons salt. Combine the flour and ¼ teaspoon pepper in a bowl, add the beef and toss to coat well. Heat 3 teaspoons of the oil in a large Dutch oven or other heavy ovenproof pot with a lid. Add the beef a few pieces at a time; do not overcrowd. Cook, turning the pieces until beef is browned on all sides, about 5 minutes per batch; add more oil as needed between batches.",
+   "Remove the beef from the pot and add the vinegar, wine, garlic and thyme. Cook over medium-high heat, scraping the pan with a wooden spoon to loosen any browned bits, until the wine is reduced by about half, about 4 minutes. Add the beef, hand-crushed tomatoes with their juices, beef broth and bay leaves. Bring to a simmer on the stovetop, then cover and transfer to the oven.",
+   "Braise in the oven until the beef is tender, about 1½ hours. Stir in the onions, carrots and potatoes, making sure they’re mostly submerged (add a splash more broth or water if needed). Cover and return to the oven until the vegetables are tender, 50 to 60 minutes. Discard the bay leaves and thyme stems, season with salt and pepper to taste, and serve."
   ],
   "tips": [
    "Choosing the beef: When choosing a cut of beef for the stew, consider chuck roast, bottom round, top round or a mix of the above, often sold as “stew meat.” These all have enough collagen and fat to emerge soft and tender from the pot. Avoid leaner cuts like tenderloin or sirloin, which tend to toughen up after a long simmer.",
-   "Firm potatoes: the tomatoes' acidity slows potatoes from softening. If they're still firm, keep simmering, covered, 10 to 15 minutes more; check that they're submerged and the pot is at a steady simmer."
+   "Firm potatoes: the tomatoes' acidity slows potatoes from softening. If they're still firm, return the pot to the oven, covered, for 15 minutes more and check that they're submerged.",
+   "Stovetop: instead of the oven, keep the covered pot at a gentle simmer on the stove (about 1½ hours for the beef, then 45 to 50 minutes with the vegetables), stirring and scraping the bottom now and then so the tomatoes don't scorch."
   ],
   "notes": [
-   "Adapted from the NYT original: the beef is doubled to 2 pounds and salted before browning; a can of hand-crushed whole tomatoes plus 1½ cups beef broth replaces the 3½ cups broth; garlic and thyme are added and the wine is reduced; the vinegar is cut to 1 tablespoon; and the potatoes go in with the onions and carrots for a longer simmer."
+   "Adapted from the NYT original: the beef is doubled to 2 pounds and salted before browning; a can of hand-crushed whole tomatoes plus 1½ cups beef broth replaces the 3½ cups broth; garlic and thyme are added and the wine is reduced; the vinegar is cut to 1 tablespoon; the stew braises in the oven, and the potatoes go in with the onions and carrots for a longer simmer."
   ],
   "source": {
    "label": "NYT Cooking, Molly O’Neill",
    "url": ""
   },
   "createdAt": "2026-11-05T18:24:00Z",
-  "updatedAt": "2026-12-24T16:00:00Z"
+  "updatedAt": "2026-12-24T16:20:00Z"
  },
  "middle-school-tacos": {
   "title": "Middle-School Tacos",
