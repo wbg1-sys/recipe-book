@@ -3906,9 +3906,9 @@
     "item": "red wine"
    },
    {
-    "qty": 3.5,
-    "unit": "cup",
-    "item": "beef broth, homemade or low-sodium canned"
+    "qty": 1,
+    "unit": "can",
+    "item": "(28-ounce) whole peeled tomatoes, crushed by hand, with their juices"
    },
    {
     "qty": 2,
@@ -3929,19 +3929,22 @@
   ],
   "steps": [
    "Combine the flour and ¼ teaspoon pepper in a bowl, add the beef and toss to coat well. Heat 3 teaspoons of the oil in a large pot. Add the beef a few pieces at a time; do not overcrowd. Cook, turning the pieces until beef is browned on all sides, about 5 minutes per batch; add more oil as needed between batches.",
-   "Remove the beef from the pot and add the vinegar and wine. Cook over medium-high heat, scraping the pan with a wooden spoon to loosen any browned bits. Add the beef, beef broth and bay leaves. Bring to a boil, then reduce to a slow simmer.",
-   "Cover and cook, skimming broth from time to time, until the beef is tender, about 1½ hours. Add the onions and carrots and simmer, covered, for 10 minutes. Add the potatoes and simmer until vegetables are tender, about 30 minutes more. Add broth or water if the stew is dry. Season with 2 teaspoons salt and pepper to taste. Ladle among 4 bowls and serve."
+   "Remove the beef from the pot and add the vinegar and wine. Cook over medium-high heat, scraping the pan with a wooden spoon to loosen any browned bits. Add the beef, hand-crushed tomatoes with their juices, and bay leaves. Bring to a boil, then reduce to a slow simmer.",
+   "Cover and cook, skimming broth from time to time, until the beef is tender, about 1½ hours. Add the onions, carrots and potatoes and simmer, covered, stirring occasionally, until the vegetables are tender, 45 to 50 minutes. Add broth or water if the stew is dry. Season with 2 teaspoons salt and pepper to taste. Ladle among 4 bowls and serve."
   ],
   "tips": [
-   "Choosing the beef: When choosing a cut of beef for the stew, consider chuck roast, bottom round, top round or a mix of the above, often sold as “stew meat.” These all have enough collagen and fat to emerge soft and tender from the pot. Avoid leaner cuts like tenderloin or sirloin, which tend to toughen up after a long simmer."
+   "Choosing the beef: When choosing a cut of beef for the stew, consider chuck roast, bottom round, top round or a mix of the above, often sold as “stew meat.” These all have enough collagen and fat to emerge soft and tender from the pot. Avoid leaner cuts like tenderloin or sirloin, which tend to toughen up after a long simmer.",
+   "Firm potatoes: the tomatoes' acidity slows potatoes from softening. If they're still firm, keep simmering, covered, 10 to 15 minutes more; check that they're submerged and the pot is at a steady simmer."
   ],
-  "notes": [],
+  "notes": [
+   "Adapted: a can of hand-crushed whole tomatoes replaces the beef broth, and the potatoes go in with the onions and carrots for a longer simmer."
+  ],
   "source": {
    "label": "NYT Cooking, Molly O’Neill",
    "url": ""
   },
   "createdAt": "2026-11-05T18:24:00Z",
-  "updatedAt": "2026-12-24T15:00:00Z"
+  "updatedAt": "2026-12-24T15:30:00Z"
  },
  "middle-school-tacos": {
   "title": "Middle-School Tacos",
